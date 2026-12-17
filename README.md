@@ -1,10 +1,10 @@
-# P1 — Análise de Viabilidade Técnica para Uso de IA no Atendimento Estudantil
+# P1 - Análise de Viabilidade Técnica para Uso de IA no Atendimento Estudantil
 
 [![Programa](https://img.shields.io/badge/Programa-TrendsIA%20%7C%20ResTIC%2057-blue)](https://github.com/LPSS10/trends-ia-projeto-p1)
 [![Status](https://img.shields.io/badge/Etapa%20Atual-N%C3%ADvel%20B%C3%A1sico%20(p1--basico)-green)](#3-cronograma-incremental-e-marcos-tags-git)
 [![Privacidade](https://img.shields.io/badge/Dados-100%25%20Fict%C3%ADcios%20(LGPD)-orange)](#5-governan%C3%A7a-e-prote%C3%A7%C3%A3o-de-dados)
 
-Estudo de viabilidade técnica, operacional, ética e legal para avaliar a adoção de Inteligência Artificial (Modelos de Linguagem — LLMs) no fluxo de atendimento de uma instituição de ensino digital.
+Estudo de viabilidade técnica, operacional, ética e legal para avaliar a adoção de Inteligência Artificial (Modelos de Linguagem - LLMs) no fluxo de atendimento de uma instituição de ensino digital.
 
 O propósito deste projeto é **o futuro desenvolvimento do sistema de atendimento**, estabelecendo com base em evidências empíricas quais módulos justificam o uso de IA, quais devem ser resolvidos por regras determinísticas convencionais e quais não devem ser automatizados nas condições atuais.
 
